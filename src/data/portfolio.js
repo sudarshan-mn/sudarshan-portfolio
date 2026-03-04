@@ -1,6 +1,6 @@
-import complaintSlaImg from '../assets/projects/complaint-sla.svg'
-import bookingPlatformImg from '../assets/projects/booking-platform.svg'
-import studentManagementImg from '../assets/projects/student-management.svg'
+import complaintSlaImg from '../assets/projects/enterprise-complaint.png'
+import bookingPlatformImg from '../assets/projects/booking-platform.png'
+import studentManagementImg from '../assets/projects/student-management.png'
 
 export const portfolio = {
   name: 'Sudarshan M N',

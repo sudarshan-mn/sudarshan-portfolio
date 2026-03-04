@@ -1,5 +1,5 @@
 import { motion as Motion } from 'framer-motion'
-import { FiArrowRight, FiGithub, FiMail, FiMapPin } from 'react-icons/fi'
+import { FiArrowRight, FiDownload, FiGithub, FiMail, FiMapPin } from 'react-icons/fi'
 import Container from './Container.jsx'
 import { portfolio } from '../data/portfolio.js'
 
@@ -60,6 +60,13 @@ export default function Hero() {
                 className="btn"
               >
                 GitHub <FiGithub />
+              </a>
+              <a
+                href="/Sudarshan_Java_FullStack_resume.pdf"
+                className="btn"
+                download
+              >
+                Download resume <FiDownload />
               </a>
             </Motion.div>
 
