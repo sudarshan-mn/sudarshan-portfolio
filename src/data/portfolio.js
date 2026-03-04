@@ -17,7 +17,7 @@ export const portfolio = {
   },
   about: [
     'Backend-focused Java Full Stack Developer experienced in building scalable backend systems using Spring Boot, REST APIs, JWT authentication, and MySQL.',
-    'I specialize in backend architecture, authentication systems, and REST API design. I enjoy building production-style backend systems and improving my skills through real-world projects.',
+    'I specialize in backend architecture, authentication systems, and REST API design. I enjoy building enterprise-style backend systems and improving my skills through real-world projects.',
     'I have solved 170+ Data Structures and Algorithms problems on LeetCode and continuously work on strengthening my backend engineering and system design skills.',
   ],
   skills: [
@@ -66,7 +66,7 @@ export const portfolio = {
       title: 'Enterprise Complaint & SLA Management System',
       image: complaintSlaImg,
       description:
-        'A production-style backend system designed to manage complaints with role-based access control and automated SLA tracking.',
+        'A scalable backend system designed to manage complaints with role-based access control and automated SLA tracking.',
       features: [
         'JWT Authentication',
         'Role-based access control with 5 roles (Admin, Customer, Engineer, Lead, Manager)',
@@ -120,7 +120,7 @@ export const portfolio = {
         'Completed 6 months of intensive full stack training focused on backend development.',
         'Built backend applications using Spring Boot, REST APIs, and MySQL.',
         'Worked with Postman for API testing and Swagger for API documentation.',
-        'Strengthened backend fundamentals and gained hands-on experience building production-style backend systems.',
+        'Strengthened backend fundamentals and gained hands-on experience building production-ready backend services.',
       ],
     },
   ],

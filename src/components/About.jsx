@@ -30,7 +30,7 @@ export default function About() {
           <SectionHeading
             eyebrow="About"
             title="Backend-focused engineering with a product mindset"
-            subtitle="I enjoy building production-style backend systems with strong security, clean API design, and scalable patterns."
+            subtitle="I enjoy building real-world backend systems with strong security, clean API design, and scalable patterns."
           />
         </Reveal>
 
